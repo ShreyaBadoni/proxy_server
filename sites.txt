@@ -1,0 +1,16 @@
+curl.exe -x http://127.0.0.1:8888 http://example.com
+curl.exe -x http://127.0.0.1:8888 http://httpbin.org/get
+gcc -pthread proxy_server.c -o proxy_server
+sudo ./proxy_server 8888
+POST
+curl -x http://127.0.0.1:8888 -X POST http://httpbin.org/post \
+     -d "name=shreya&msg=hello"
+PUT
+curl -x http://127.0.0.1:8888 -X PUT http://httpbin.org/put \
+     -d "update=true"
+DELETE
+curl -x http://127.0.0.1:8888 -X DELETE http://httpbin.org/delete
+1.gcc -pthread proxy_server.c -o proxy_server
+2../proxy_server
+3.sudo python3 dashboard_server.py(another terminal)
+4.requests(another terminal)
